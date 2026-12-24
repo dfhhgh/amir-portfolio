@@ -378,10 +378,10 @@ function Hero() {
             animation: "fadeUp 0.7s 0.2s ease both",
           }}>
             <Typewriter words={[
-              "Backend Developer",
-              ".NET Architect",
-              "API Engineer",
-              "Systems Builder",
+              "Flutter Developer",
+              "AI Engineer",
+              "Mobile Application Developer",
+              "AI & Computer Vision Developer",
             ]} />
           </div>
 
@@ -391,12 +391,10 @@ function Hero() {
             marginBottom: 40, fontWeight: 300,
             animation: "fadeUp 0.7s 0.3s ease both",
           }}>
-            I craft{" "}
-            <span style={{ color: "#94a3b8" }}>scalable backend systems</span>{" "}
-            and{" "}
-            <span style={{ color: "#94a3b8" }}>high-performance APIs</span>{" "}
-            with .NET — turning complex business logic into elegant, maintainable code.
-            Based in Egypt, building for the world.
+            I build cross-platform mobile applications with Flutter and Dart, and
+            develop AI-powered solutions using machine learning and computer vision.
+            Passionate about building scalable applications, intelligent systems,
+            and seamless user experiences.
           </p>
 
           {/* CTA buttons */}
@@ -549,7 +547,7 @@ function TerminalCard() {
         }}>
           {[
             ['"name"',      '"Amir Omran"'],
-            ['"role"',      '"Backend Developer (.NET)"'],
+            ['"role"',      '"Flutter Developer | AI Engineer"'],
             ['"location"',  '"Egypt 🇪🇬"'],
             ['"focus"',     '"Scalable APIs & Systems"'],
             ['"status"',    '"Open to work ✅"'],
@@ -606,14 +604,15 @@ function About() {
               fontSize: "clamp(32px, 4vw, 48px)", lineHeight: 1.1,
               color: "#f1f5f9", marginBottom: 28,
             }}>
-              Backend engineer<br />
-              <span className="gradient-text">with a system-first mindset</span>
+              Flutter Developer &amp; AI Engineer<br />
+              <span className="gradient-text">with a passion for building intelligent applications</span>
             </h2>
 
             <p style={{ color: "#64748b", lineHeight: 1.85, marginBottom: 20, fontWeight: 300 }}>
-              I'm a <span style={{ color: "#94a3b8", fontWeight: 400 }}>Backend Developer specializing in .NET</span>,
-              focused on designing and building backend systems that scale cleanly and perform reliably.
-              My work lives in the layers that users never see — and that's exactly where I like to be.
+              I'm a <span style={{ color: "#94a3b8", fontWeight: 400 }}>software developer specializing in Flutter mobile development and AI engineering</span>.
+              I build responsive, cross-platform applications with clean architecture, efficient state
+              management, and seamless API integration. I also work with machine learning and computer
+              vision to develop intelligent solutions that solve real-world problems.
             </p>
             <p style={{ color: "#64748b", lineHeight: 1.85, marginBottom: 36, fontWeight: 300 }}>
               From architecting REST APIs to designing SQL Server schemas, I care deeply about code
@@ -665,7 +664,7 @@ function About() {
               </div>
               <div>
                 <div style={{ fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: 18, color: "#f1f5f9" }}>Amir Omran</div>
-                <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 12, color: "#60a5fa", marginTop: 2 }}>Backend Developer (.NET)</div>
+                <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 12, color: "#60a5fa", marginTop: 2 }}>Flutter Developer | AI Engineer</div>
               </div>
             </div>
 
@@ -700,25 +699,141 @@ function About() {
 }
 
 // ── Skills ──────────────────────────────────────────────────────────────────
-const SKILLS = [
-  { name: "C#", icon: "⚙️", level: 92, cat: "Language" },
-  { name: ".NET Web API", icon: "🔷", level: 90, cat: "Framework" },
-  { name: "SQL Server", icon: "🗄️", level: 87, cat: "Database" },
-  { name: "Python", icon: "🐍", level: 78, cat: "Language" },
-  { name: "REST APIs", icon: "🔗", level: 93, cat: "Architecture" },
-  { name: "Entity Framework", icon: "📦", level: 85, cat: "ORM" },
-  { name: "Git & GitHub", icon: "📂", level: 88, cat: "DevOps" },
-  { name: "Clean Architecture", icon: "🏗️", level: 82, cat: "Pattern" },
-  { name: "LINQ", icon: "🔍", level: 86, cat: ".NET" },
-  { name: "Docker", icon: "🐳", level: 70, cat: "DevOps" },
-  { name: "JWT Auth", icon: "🔐", level: 84, cat: "Security" },
-  { name: "Postman", icon: "📮", level: 89, cat: "Tools" },
+const SKILL_GROUPS = [
+  {
+    title: "Backend & .NET Development",
+    skills: [
+      { name: "C#", icon: "⚙️", level: 92, cat: "Language" },
+      { name: ".NET Web API", icon: "🔷", level: 90, cat: "Framework" },
+      { name: "SQL Server", icon: "🗄️", level: 87, cat: "Database" },
+      { name: "Python", icon: "🐍", level: 78, cat: "Language" },
+      { name: "REST APIs", icon: "🔗", level: 93, cat: "Architecture" },
+      { name: "Entity Framework", icon: "📦", level: 85, cat: "ORM" },
+      { name: "Git & GitHub", icon: "📂", level: 88, cat: "DevOps" },
+      { name: "Clean Architecture", icon: "🏗️", level: 82, cat: "Pattern" },
+      { name: "LINQ", icon: "🔍", level: 86, cat: ".NET" },
+      { name: "Docker", icon: "🐳", level: 70, cat: "DevOps" },
+      { name: "JWT Auth", icon: "🔐", level: 84, cat: "Security" },
+      { name: "Postman", icon: "📮", level: 89, cat: "Tools" },
+    ],
+  },
+  {
+    title: "Flutter & Mobile Development",
+    subgroups: [
+      {
+        label: "Core Flutter Development",
+        skills: [
+          { name: "Flutter", icon: "📱", cat: "Core Flutter" },
+          { name: "Dart", icon: "🎯", cat: "Core Flutter" },
+          { name: "Object-Oriented Programming (OOP)", icon: "🧩", cat: "Core Flutter" },
+          { name: "Flutter Widgets & Lifecycle", icon: "🧱", cat: "Core Flutter" },
+          { name: "Responsive UI Design", icon: "🖥️", cat: "Core Flutter" },
+          { name: "Material Design", icon: "🎨", cat: "Core Flutter" },
+          { name: "Navigation & Routing", icon: "🧭", cat: "Core Flutter" },
+          { name: "Forms & Input Validation", icon: "📝", cat: "Core Flutter" },
+        ],
+      },
+      {
+        label: "State Management",
+        skills: [
+          { name: "Riverpod", icon: "🌊", cat: "State Mgmt" },
+          { name: "Provider", icon: "🔌", cat: "State Mgmt" },
+          { name: "State Management Architecture", icon: "🗂️", cat: "State Mgmt" },
+        ],
+      },
+      {
+        label: "Asynchronous Programming",
+        skills: [
+          { name: "Future Handling & async/await", icon: "⏳", cat: "Async" },
+          { name: "FutureBuilder & StreamBuilder", icon: "🔄", cat: "Async" },
+          { name: "Error Handling & Loading States", icon: "🐞", cat: "Async" },
+          { name: "Asynchronous API Operations", icon: "⚡", cat: "Async" },
+        ],
+      },
+      {
+        label: "Backend & API Integration",
+        skills: [
+          { name: "REST API & HTTP Requests", icon: "🔗", cat: "Mobile API" },
+          { name: "JSON Serialization & Deserialization", icon: "📦", cat: "Mobile API" },
+          { name: "API Error Handling", icon: "🛑", cat: "Mobile API" },
+          { name: "Authentication", icon: "🔐", cat: "Mobile API" },
+          { name: "Firebase (Auth & Firestore)", icon: "🔥", cat: "Mobile API" },
+        ],
+      },
+      {
+        label: "Mobile Development Practices",
+        skills: [
+          { name: "Clean Architecture", icon: "🏗️", cat: "Practice" },
+          { name: "Separation of Concerns", icon: "🧩", cat: "Practice" },
+          { name: "Reusable Widgets", icon: "♻️", cat: "Practice" },
+          { name: "Code Organization", icon: "🗂️", cat: "Practice" },
+          { name: "Debugging & Troubleshooting", icon: "🐛", cat: "Practice" },
+          { name: "Performance Optimization", icon: "🚀", cat: "Practice" },
+          { name: "Git & GitHub", icon: "📂", cat: "Practice" },
+          { name: "Android Development", icon: "🤖", cat: "Practice" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "AI & Machine Learning",
+    skills: [
+      { name: "Python", icon: "🐍", cat: "AI Language" },
+      { name: "Machine Learning", icon: "📈", cat: "AI/ML" },
+      { name: "Deep Learning Fundamentals", icon: "🧠", cat: "AI/ML" },
+      { name: "Computer Vision", icon: "👁️", cat: "AI/ML" },
+      { name: "YOLOv8 & Ultralytics", icon: "🎯", cat: "AI/ML" },
+      { name: "OpenCV & Image Processing", icon: "🖼️", cat: "AI/ML" },
+      { name: "Model Inference", icon: "🔬", cat: "AI/ML" },
+      { name: "AI Model Deployment", icon: "🚀", cat: "MLOps" },
+      { name: "AI Service REST APIs", icon: "🔗", cat: "API" },
+      { name: "Flask", icon: "🧪", cat: "Framework" },
+      { name: "NumPy", icon: "🔢", cat: "Data" },
+      { name: "Pandas", icon: "🐼", cat: "Data" },
+      { name: "Scikit-learn", icon: "📊", cat: "AI/ML" },
+    ],
+  },
 ];
 
 
 
 function Skills() {
   const [ref, visible] = useInView();
+
+  const allSkills = SKILL_GROUPS.flatMap(g =>
+    g.subgroups ? g.subgroups.flatMap(s => s.skills) : g.skills
+  );
+  const delayFor = sk => Math.min(allSkills.indexOf(sk), 14) * 0.05;
+
+  const gridStyle = {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))",
+    gap: 16,
+  };
+
+  const renderSkill = sk => (
+    <div
+      key={`${sk.name}-${sk.cat}`}
+      className="card-hover"
+      style={{
+        background: "rgba(13,14,20,0.8)",
+        border: "1px solid rgba(255,255,255,0.06)",
+        borderRadius: 14, padding: "22px 24px",
+        opacity: visible ? 1 : 0,
+        transform: visible ? "none" : "translateY(20px)",
+        transition: `opacity 0.5s ${delayFor(sk)}s, transform 0.5s ${delayFor(sk)}s`,
+      }}
+    >
+      <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+          <span style={{ fontSize: 22 }}>{sk.icon}</span>
+          <div>
+            <div style={{ fontWeight: 500, fontSize: 14, color: "#e2e8f0" }}>{sk.name}</div>
+            <div style={{ fontSize: 11, color: "#334155", fontFamily: "'JetBrains Mono', monospace", marginTop: 2 }}>{sk.cat}</div>
+          </div>
+      </div>
+
+    </div>
+  );
 
   return (
     <section
@@ -742,39 +857,51 @@ function Skills() {
             <span className="gradient-text">with confidence</span>
           </h2>
           <p style={{ color: "#475569", maxWidth: 340, fontWeight: 300, lineHeight: 1.7 }}>
-            Technologies I use daily to build production-grade backend systems.
+            Technologies I use to build cross-platform mobile apps, AI-powered systems,
+            and production-grade backend services.
           </p>
         </div>
 
-        <div style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))",
-          gap: 16,
-        }}>
-          {SKILLS.map((sk, i) => (
-            <div
-              key={sk.name}
-              className="card-hover"
-              style={{
-                background: "rgba(13,14,20,0.8)",
-                border: "1px solid rgba(255,255,255,0.06)",
-                borderRadius: 14, padding: "22px 24px",
-                opacity: visible ? 1 : 0,
-                transform: visible ? "none" : "translateY(20px)",
-                transition: `opacity 0.5s ${i * 0.05}s, transform 0.5s ${i * 0.05}s`,
-              }}
-            >
-              <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-                  <span style={{ fontSize: 22 }}>{sk.icon}</span>
-                  <div>
-                    <div style={{ fontWeight: 500, fontSize: 14, color: "#e2e8f0" }}>{sk.name}</div>
-                    <div style={{ fontSize: 11, color: "#334155", fontFamily: "'JetBrains Mono', monospace", marginTop: 2 }}>{sk.cat}</div>
-                  </div>
+        {SKILL_GROUPS.map((group, gi) => {
+          const count = group.subgroups
+            ? group.subgroups.reduce((n, s) => n + s.skills.length, 0)
+            : group.skills.length;
+
+          return (
+            <div key={group.title} style={{ marginTop: gi === 0 ? 0 : 64 }}>
+              {/* Group heading */}
+              <div style={{
+                display: "flex", alignItems: "center", gap: 16,
+                marginBottom: group.subgroups ? 4 : 24,
+              }}>
+                <h3 style={{
+                  fontFamily: "'Syne', sans-serif", fontWeight: 700,
+                  fontSize: "clamp(19px, 2.2vw, 24px)", color: "#f1f5f9",
+                }}>{group.title}</h3>
+                <div style={{ flex: 1, height: 1, background: "rgba(37,99,235,0.15)" }} />
+                <span style={{
+                  fontFamily: "'JetBrains Mono', monospace", fontSize: 11,
+                  color: "#334155", letterSpacing: "0.08em", whiteSpace: "nowrap",
+                }}>{count} skills</span>
               </div>
 
+              {group.subgroups ? (
+                group.subgroups.map((sg, si) => (
+                  <div key={sg.label}>
+                    <div style={{
+                      fontFamily: "'JetBrains Mono', monospace", fontSize: 11,
+                      letterSpacing: "0.12em", textTransform: "uppercase",
+                      color: "#60a5fa", marginTop: si === 0 ? 20 : 32, marginBottom: 14,
+                    }}>{sg.label}</div>
+                    <div style={gridStyle}>{sg.skills.map(renderSkill)}</div>
+                  </div>
+                ))
+              ) : (
+                <div style={gridStyle}>{group.skills.map(renderSkill)}</div>
+              )}
             </div>
-          ))}
-        </div>
+          );
+        })}
       </div>
     </section>
   );
